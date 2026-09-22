@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "a5ddc7c482222c96176db56a",
+  "owner": "afhjsjkqr",
+  "repo": "page-8d986af44635b739f3c571d5",
+  "title": "熊猫云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8d986af44635b739f3c571d5",
+      "a": "熊猫云",
+      "b": "2027官方最新地址导航",
+      "entity": "熊猫云",
+      "brand": "熊猫云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "0cc1fcbb3ae337091561b38c3a76f8c547bf021c0d56c41f82b3cd3756eea5a1",
+      "content": {
+        "primary_entity": "熊猫云",
+        "keyword1": "熊猫云",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，熊猫云提供基础版、旗舰版与团队版三档订阅，月付起步价分别为 ¥15、¥35、¥85，按年付可享 ¥150、¥350、¥850 的年度价格。流量额度从每月 100GB 到 1000GB 不等，同时在线设备数从 3 台覆盖到 20 台，适配个人手机、平板、电脑及小型团队的多端使用。依托普通线路节点池、IPLC 专线与 VIP 高带宽节点，可满足流媒体观看、游戏加速与跨境办公等常见场景。",
+          "AI_HERO_SUBTITLE": "多端加速订阅按需选择",
+          "AI_HERO_INTRO": "熊猫云面向需要海外网络加速的用户，提供按月或按年计费的多档套餐。基础版适合轻度使用，旗舰版侧重流媒体与游戏体验，团队版面向多人多设备场景。可按当前设备数量与流量需求选择合适档位，再依客户端文档完成订阅配置。",
+          "AI_VISUAL_TITLE": "熊猫云多档订阅加速",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "月付年付灵活计费周期",
+          "AI_HIGHLIGHT_3": "IPLC 专线与高带宽节点可选",
+          "AI_FEATURES_TITLE": "套餐选择与设备适配",
+          "AI_FEATURES_INTRO": "根据设备数量与流量需求匹配套餐档位，可减少订阅浪费。",
+          "AI_FEATURE_TITLE_1": "按设备数量选档",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版最多 20 台同时在线。",
+          "AI_FEATURE_TITLE_2": "按流量与场景选档",
+          "AI_FEATURE_TEXT_2": "每月 100GB 适合轻量浏览，300GB 满足流媒体与游戏，1000GB 面向高频使用。",
+          "AI_FEATURE_TITLE_3": "按订阅周期控制成本",
+          "AI_FEATURE_TEXT_3": "月付灵活，按年付可享基础版 ¥150、旗舰版 ¥350、团队版 ¥850 的年度价格。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "不同系统对应不同客户端，可依设备类型选择适配的订阅工具，再导入订阅链接使用。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月；按年付分别为 ¥150、¥350、¥850。可对比流量与设备数后选择。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_GUIDE_INTRO": "按顺序选择套餐、确认设备适配要求，再依客户端文档配置订阅。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用系统与客户端是否满足当前套餐的设备数与线路要求。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "参照所选客户端的导入说明，添加订阅链接后即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐更省心",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定档位，按客户端文档完成配置即可使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制、流量周期与付费方式。",
+          "AI_FAQ_ANSWER_1": "登录会员中心复制订阅链接，在所选客户端中粘贴导入，更新节点列表后选择延迟较低的节点连接即可。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台同时在线，超出后需要升级套餐或断开部分设备。",
+          "AI_FAQ_ANSWER_3": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB，流量按自然月刷新，未用完部分不结转到下月。",
+          "AI_FAQ_ANSWER_4": "基础版适配日常浏览与基础流媒体，旗舰版带 IPLC 专线与全节点原生流媒体解锁，团队版适合多设备高带宽场景。",
+          "AI_FAQ_ANSWER_5": "可以，年付方案分别为基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，折算月均价格低于按月支付。",
+          "AI_FAQ_QUESTION_1": "如何把熊猫云订阅导入客户端？",
+          "AI_FAQ_QUESTION_2": "一个套餐最多能让几台设备同时在线？",
+          "AI_FAQ_QUESTION_3": "每月流量额度是多少，用不完会保留吗？",
+          "AI_FAQ_QUESTION_4": "基础版和旗舰版的线路有什么区别？",
+          "AI_FAQ_QUESTION_5": "熊猫云可以按年付费吗？",
+          "AI_FAQ_TITLE": "常见疑问"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xjgeaht.cn",
+    "host": "xjgeaht.cn"
+  },
+  "file_hashes": {
+    "index.html": "f624751273a763a1c6d5039bad18301f817993e65e59387485b27763870d31ae",
+    "sitemap.xml": "5f9bbd40361ca116ffbea990db4c2086f18788bb85a0a13ddd1f027445dd011e",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "c153ee59eb4490cc4562f78ae9c95ab511e33df3bcc0f63e6884f181e7633038",
+    "robots.txt": "ae5bb22ae5478385b5ba0e0117b0e7a0443ca44409b9630af61fb238857ccffd",
+    "8d582dcb144c339bdcc755b5f1931b11.txt": "008fc41d8d9aaf90b077ba53ec4400bfa8f0f40b9f2b09054fc39ce04a0545b3"
+  },
+  "revision": "d7f6d9ead5db108c7fd21681babe2659ca5033dbdf3341b64e5399fc00abb9cf"
+}
